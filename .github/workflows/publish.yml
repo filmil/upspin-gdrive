@@ -71,6 +71,9 @@ jobs:
       # hashes the release no longer serves. BCR verifies attestations at
       # presubmit and this registry does not, so BCR is the one that keeps
       # them. Entries here simply have no attestations.json.
+      # Publishing to BCR is on demand (publish-bcr.yml, run by hand), so a
+      # release carries the two .intoto.jsonl assets only once it is
+      # published there.
       attest: false
       draft: false
     permissions:
